@@ -1,16 +1,77 @@
-## Hi there 👋
+# 👋 Hello, I'm Meetrajsinh Gohil
 
-<!--
-**meetrajsinh005/meetrajsinh005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Graduate from VNSGU Surat  
+💻 PHP & MySQL Web Developer  
+📍 Navsari, Gujarat, India  
+🚀 Passionate about Web Development, Backend Systems and AI Tools
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 🛠 Skills & Technologies
+
+- PHP
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- MS Excel
+- MS Word
+- Git & GitHub
+
+---
+
+# 🚚 Featured Project
+
+## Speedy Courier Management System
+
+A complete web-based Courier Management System developed using PHP, MySQL, JavaScript and Bootstrap.
+
+### Main Features:
+- Admin Dashboard
+- Customer Panel
+- Delivery Boy Panel
+- Live Courier Tracking
+- OTP Delivery Verification
+- Smart Pricing Calculator
+- Pincode API Integration
+- Mobile Responsive UI
+
+🔗 Project Repository:  
+https://github.com/meetrajsinh005/online_courier_system
+
+---
+
+# 💼 Current Experience
+
+## Data Manager (Part-Time)
+Dr. Hedgewar Seva Samiti  
+Navsari, Gujarat
+
+- Documentation handling
+- Data management
+- Excel reporting
+- Record maintenance
+
+---
+
+# 📚 Currently Learning
+
+- Advanced PHP
+- APIs Integration
+- GitHub Workflow
+- Modern Web Development
+
+---
+
+# 📫 Connect With Me
+
+- LinkedIn:  
+https://linkedin.com/in/gohil-meetrajsinh
+
+- Email:  
+gohilmeetrajsinh2005@gmail.com
+
+---
+
+⭐ “Always learning and building new things.”
